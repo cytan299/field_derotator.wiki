@@ -55,7 +55,7 @@ Here are the documents that I have written to support the installation and use o
 
 These photos taken on the evening of 27 May 2015 with an exposure time of 480 s of the Hercules cluster with the derotator turned *off*. I have placed an arrow to a star that is clearly oblong.
 
-<a href="README.md">aaa</a>
+<a href="../README.md">aaa</a>
 
 
 ![M13 without derotator](https://github.com/cytan299/field_derotator/blob/master/wiki_pics/Photo8_M13_bad.jpg)
