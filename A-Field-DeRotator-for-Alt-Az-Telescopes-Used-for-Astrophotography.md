@@ -22,6 +22,5 @@ become astrophotography platforms.
 
 ## The GUI frontend
 
-![The GUI frontend](https://github.com/cytan299/field_derotator/blob/master/frontend/derot/help/introduction/pics/interface.png)
-
+![The GUI frontend](https://github.com/cytan299/field_derotator/blob/master/frontend/derot/help/help_interface/pics/derotator_interface.png)
 
