@@ -12,6 +12,25 @@ mounted telescopes, I have designed and built a field derotator that
 removes this degree of freedom and thus allows alt-az telescopes to
 become astrophotography platforms.
 
+## Goal
+
+I have built a fully functional field derotator that consists of both
+a mechanical derotator and an Arduino based controller for the
+LX200. All hardware, drawings, schematics, software and documentation
+are open source with the respective licenses described below.
+
+I hope that this device will be useful for astrophotographers who find
+polar mounts a real pain in the rear to use, and prefer alt-az mounts
+instead.
+
+## IMPORTANT!
+
+Field derotation **cannot** work without an off-axis guider. If you
+don't plan on investing in an off-axis guider, don't bother building
+this device because field derotation will not work without it.
+See the document [An Analysis Of Field De-rotation For Alt-Az Mounted Telescopes](https://github.com/cytan299/field_derotator/blob/master/field_derotator_formula/field_derotator_formula.pdf) for
+the explanation.
+
 # The completed Field DeRotator
 
 ## The controller and the derotator
@@ -25,4 +44,3 @@ become astrophotography platforms.
 ## The GUI frontend
 
 ![The GUI frontend](https://github.com/cytan299/field_derotator/blob/master/frontend/derot/help/help_interface/pics/derotator_interface.png)
-
