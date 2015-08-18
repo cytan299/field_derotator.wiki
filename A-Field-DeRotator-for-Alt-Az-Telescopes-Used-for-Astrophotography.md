@@ -46,7 +46,7 @@ Here are the documents that I have written to support the installation and use o
 
 I have built the field derotator to be work as autonomously as possible. Here are some features that I have built into the system
 
-* Control of the field derotator with a GUI via WIFI.
+* Control of the field derotator with a GUI via WIFI or USB serial.
 * Control of the field derotator in standalone mode with a controller box.
 * Dynamic query of the LX200 for the direction it is pointing --- the user does not need to input star coordinates.
 * Derotation corrections are done automaticaly.
