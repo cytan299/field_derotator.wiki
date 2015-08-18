@@ -67,3 +67,15 @@ These photos taken on the evening of 27 May 2015 with an exposure time of 480 s 
 This is the Hercules cluster with the derotator turned *on* with the same integration time. It is clear that the stars the round! And if you look carefully, the central part of the cluster is also clearer. Success!!!!
 
 ![M13 with derotator](https://github.com/cytan299/field_derotator/blob/master/wiki_pics/Photo9_M13_good.jpg)
+
+## Copyright
+All the software, documentation, hardware that I have written is
+copyright 2015 C.Y. Tan.
+
+All software is released under GPLv3
+
+All documentation is released under Creative Commons
+Attribution-ShareAlike 3.0 Unported License or GNU Free
+Documentation License, Version 1.3
+
+All hardware is released under CERN Hardware Open License v1.2
