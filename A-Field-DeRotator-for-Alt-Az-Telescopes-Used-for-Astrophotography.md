@@ -35,7 +35,7 @@ the explanation.
 
 Here are the documents that I have written to support the installation and use of the Field DeRotator
 
-* **Introduction** The [introduction](https://github.com/cytan299/field_derotator/blob/master/frontend/derot/help/introduction/introduction.html) to the Field DeRotator.
+* **Introduction** The [introduction](http://htmlpreview.github.com/?https://github.com/cytan299/field_derotator/blob/master/frontend/derot/help/introduction/introduction.html) to the Field DeRotator.
 
 # The completed Field DeRotator
 
