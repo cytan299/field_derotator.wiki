@@ -12,6 +12,7 @@ mounted telescopes, I have designed and built a field derotator that
 removes this degree of freedom and thus allows alt-az telescopes to
 become astrophotography platforms.
 
-# The completed field derotator
+# The completed Field DeRotator
 
+![The completed Field DeRotator](https://github.com/cytan299/field_derotator/tree/master/frontend/derot/help/introduction/pics/controller_derotator.png)
 
