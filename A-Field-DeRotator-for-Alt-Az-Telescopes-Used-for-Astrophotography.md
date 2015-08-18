@@ -55,5 +55,8 @@ Here are the documents that I have written to support the installation and use o
 
 This is the Hercules cluster with the derotator turned *off*. I have placed an arrow to a star that is clearly oblong.
 
+![M13 without derotator](https://github.com/cytan299/field_derotator/blob/master/wiki_pics/Photo8_M13_bad.jpg)
 
 This is the Hercules cluster with the derotator turned *on*. It is clear that the stars the round!
+
+![M13 with derotator](https://github.com/cytan299/field_derotator/blob/master/wiki_pics/Photo9_M13_good.jpg)
