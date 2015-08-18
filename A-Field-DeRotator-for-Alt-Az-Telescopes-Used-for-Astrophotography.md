@@ -31,6 +31,12 @@ this device because field derotation will not work without it.
 See the document [An Analysis Of Field De-rotation For Alt-Az Mounted Telescopes](https://github.com/cytan299/field_derotator/blob/master/field_derotator_formula/field_derotator_formula.pdf) for
 the explanation.
 
+# Documents
+
+Here are the documents that I have written to support the installation and use of the Field DeRotator
+
+* **Introduction** The [introduction](https://github.com/cytan299/field_derotator/blob/master/frontend/derot/help/introduction/introduction.html) to the Field DeRotator.
+
 # The completed Field DeRotator
 
 ## The controller and the derotator
