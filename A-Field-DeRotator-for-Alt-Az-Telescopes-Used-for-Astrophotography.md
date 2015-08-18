@@ -50,3 +50,10 @@ Here are the documents that I have written to support the installation and use o
 ## The GUI frontend
 
 ![The GUI frontend](https://github.com/cytan299/field_derotator/blob/master/frontend/derot/help/help_interface/pics/derotator_interface.png)
+
+# Results
+
+This is the Hercules cluster with the derotator turned *off*. I have placed an arrow to a star that is clearly oblong.
+
+
+This is the Hercules cluster with the derotator turned *on*. It is clear that the stars the round!
