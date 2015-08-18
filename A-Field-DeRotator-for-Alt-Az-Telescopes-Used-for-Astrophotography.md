@@ -58,6 +58,6 @@ These photos taken on the evening of 27 May 2015 with an exposure time of 480 s 
 
 ![M13 without derotator](https://github.com/cytan299/field_derotator/blob/master/wiki_pics/Photo8_M13_bad.jpg)
 
-This is the Hercules cluster with the derotator turned *on* with the same integration. It is clear that the stars the round! And if you look carefully, the central part of the cluster is also clearer. Success!!!!
+This is the Hercules cluster with the derotator turned *on* with the same integration time. It is clear that the stars the round! And if you look carefully, the central part of the cluster is also clearer. Success!!!!
 
 ![M13 with derotator](https://github.com/cytan299/field_derotator/blob/master/wiki_pics/Photo9_M13_good.jpg)
