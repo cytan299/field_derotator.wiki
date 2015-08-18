@@ -14,5 +14,4 @@ become astrophotography platforms.
 
 # The completed Field DeRotator
 
-![](../frontend/derot/help/introduction/pics/controller_derotator.png)
-
+![Alt aaa](https://github.com/cytan299/field_derotator/blob/master/frontend/derot/help/introduction/pics/controller_derotator.png)
