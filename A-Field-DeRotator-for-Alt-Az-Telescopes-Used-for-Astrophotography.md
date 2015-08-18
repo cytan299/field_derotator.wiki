@@ -1,1 +1,13 @@
-Welcome to the field_derotator wiki!
+# Preface
+
+Most telescopes used for astrophotography are equatorially
+mounted. However, the more popular computer controlled telescopes are
+alt-az mounted and are usually deemed unsuitable for
+astrophotography. The reason is that alt-az mounted telescopes have
+one more degree of freedom that is not corrected because it does not
+affect visual observations of celestial objects. Unfortunately, by
+leaving it uncorrected, alt-az telescopes cannot be used for long
+exposure astrophotography. In order to overcome this flaw in alt-az
+mounted telescopes, I have designed and built a field derotator that
+removes this degree of freedom and thus allows alt-az telescopes to
+become astrophotography platforms.
