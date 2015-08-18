@@ -68,6 +68,10 @@ This is the Hercules cluster with the derotator turned *on* with the same integr
 
 ![M13 with derotator](https://github.com/cytan299/field_derotator/blob/master/wiki_pics/Photo9_M13_good.jpg)
 
+## Acknowledgements
+
+I would like to thank D. Johnson and J. Larson for modifying the gears used in this project. The field derotator could not have been built without their help.
+
 ## Copyright
 All the software, documentation, hardware that I have written is
 copyright 2015 C.Y. Tan.
