@@ -35,7 +35,7 @@ the explanation.
 
 Here are the documents that I have written to support the installation and use of the Field DeRotator.
 
-**Note:** The links here gives a taste as to what is in the distribution. Unfortunately, the relative/absolute links in these files prevent full display of the html files.
+**Note:** The links here gives a taste as to what is in the distribution. Unfortunately, the relative/absolute links in these files prevent full display of the html files. These files can be viewed with unbroken links using the GUI frontend->Help
 
 * **Introduction** The [introduction](http://htmlpreview.github.com/?https://github.com/cytan299/field_derotator/blob/master/frontend/derot/help/introduction/introduction.html) to the Field DeRotator.
 * **Install** How to [install](http://htmlpreview.github.com/?https://github.com/cytan299/field_derotator/blob/master/frontend/derot/help/help_install/help_install.html) the derotator to the telescope and camera.
