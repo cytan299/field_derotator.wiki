@@ -38,6 +38,7 @@ Here are the documents that I have written to support the installation and use o
 **Note:** The links here gives a taste as to what is in the distribution. Unfortunately, the relative/absolute links in these files prevent full display of the html files.
 
 * **Introduction** The [introduction](http://htmlpreview.github.com/?https://github.com/cytan299/field_derotator/blob/master/frontend/derot/help/introduction/introduction.html) to the Field DeRotator.
+* **Install** How to [install](http://htmlpreview.github.com/?https://github.com/cytan299/field_derotator/blob/master/frontend/derot/help/help_install/help_install.html) the derotator to the telescope and camera.
 * **GUI interface** The [GUI interface](http://htmlpreview.github.com/?https://github.com/cytan299/field_derotator/blob/master/frontend/derot/help/help_interface/help_interface.html) to control the field derotator remotely with a computer.
 * **Controller** The [Controller interface](http://htmlpreview.github.com/?https://github.com/cytan299/field_derotator/blob/master/frontend/derot/help/help_controller/help_controller.html) to allow standalone operation of the derotator.
 
