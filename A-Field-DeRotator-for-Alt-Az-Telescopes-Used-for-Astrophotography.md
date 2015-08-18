@@ -14,4 +14,14 @@ become astrophotography platforms.
 
 # The completed Field DeRotator
 
+## The controller and the derotator
+
 ![The completed Field DeRotator](https://github.com/cytan299/field_derotator/blob/master/frontend/derot/help/introduction/pics/controller_derotator.png)
+
+## The field derotator mounted on my LX200
+
+## The GUI frontend
+
+![The GUI frontend](https://github.com/cytan299/field_derotator/blob/master/frontend/derot/help/introduction/pics/interface.png)
+
+
