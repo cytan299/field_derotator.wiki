@@ -48,7 +48,7 @@ I have built the field derotator to be work as autonomously as possible. Here ar
 
 * Control of the field derotator with a GUI via WIFI or USB serial.
 * Control of the field derotator in standalone mode with a controller box.
-* Dynamic query of the LX200 for the direction it is pointing --- the user does not need to input star coordinates.
+* Dynamic query of the LX200 for the direction it is pointing---the user does not need to input star coordinates.
 * Derotation corrections are done automaticaly.
 * Hardware home position so that the user can always place the camera to a known position.
 * Software rotation limits that can be set by the user.
