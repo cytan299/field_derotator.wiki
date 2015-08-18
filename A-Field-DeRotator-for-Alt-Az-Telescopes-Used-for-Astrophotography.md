@@ -42,6 +42,16 @@ Here are the documents that I have written to support the installation and use o
 * **GUI interface** The [GUI interface](http://htmlpreview.github.com/?https://github.com/cytan299/field_derotator/blob/master/frontend/derot/help/help_interface/help_interface.html) to control the field derotator remotely with a computer.
 * **Controller** The [Controller interface](http://htmlpreview.github.com/?https://github.com/cytan299/field_derotator/blob/master/frontend/derot/help/help_controller/help_controller.html) to allow standalone operation of the derotator.
 
+# Features of the Field DeRotator
+
+I have built the field derotator to be work as autonomously as possible. Here are some features that I have built into the system
+
+* Control of the field derotator with a GUI via WIFI.
+* Control of the field derotator in standalone mode with a controller box.
+* Dynamic query of the LX200 for the direction it is pointing --- the user does not need to input star coordinates.
+* Derotation corrections are done automaticaly.
+* Hardware home position so that the user can always place the camera to a known position.
+* Software rotation limits that can be set by the user.
 
 # The completed Field DeRotator
 
