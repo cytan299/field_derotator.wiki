@@ -12,7 +12,7 @@ mounted telescopes, I have designed and built a field derotator that
 removes this degree of freedom and thus allows alt-az telescopes to
 become astrophotography platforms.
 
-## Goal
+# Goal
 
 I have built a fully functional field derotator that consists of both
 a mechanical derotator and an Arduino based controller for the
@@ -23,7 +23,7 @@ I hope that this device will be useful for astrophotographers who find
 polar mounts a real pain in the rear to use, and prefer alt-az mounts
 instead.
 
-## IMPORTANT!
+# IMPORTANT!
 
 Field derotation **cannot** work without an off-axis guider. If you
 don't plan on investing in an off-axis guider, don't bother building
@@ -68,11 +68,11 @@ This is the Hercules cluster with the derotator turned *on* with the same integr
 
 ![M13 with derotator](https://github.com/cytan299/field_derotator/blob/master/wiki_pics/Photo9_M13_good.jpg)
 
-## Acknowledgements
+# Acknowledgements
 
 I would like to thank D. Johnson and J. Larson for modifying the gears used in this project. The field derotator could not have been built without their help.
 
-## Copyright
+# Copyright
 All the software, documentation, hardware that I have written is
 copyright 2015 C.Y. Tan.
 
