@@ -48,13 +48,13 @@ I have built the field derotator to be work as autonomously as possible. Here ar
 
 * Control of the field derotator with a GUI via WIFI or USB serial.
 * Control of the field derotator in standalone mode with a controller box.
-* Dynamic query of the LX200 for the direction it is pointing --- the user does not need to input star coordinates or latitude of the location the telescope is mounted. Of course, the user must have already 2-star aligned the LX200 for this to work :)
-* Derotation corrections are done automaticaly.
-* Hardware home position so that the user can always place the camera to a known position.
+* Dynamic query of the LX200 for the direction it is pointing --- the user does not need to input star coordinates or the latitude of where the telescope is mounted. Of course, the user must have already 2-star aligned the LX200 for this to work :)
+* Derotation corrections are done automatically after the user presses a single button.
+* Hardware home position so that the user can always rotate the camera to a known position.
 * Software rotation limits that can be set by the user.
 * Derotator can be rotated to any arbitrary position to find a good guide star.
 * A software home position can be defined w.r.t. the hardware home position.
-* All limits and software home positions can be saved in EEPROM on the controller and retrieved at any time.
+* All limits and one software home position can be saved in EEPROM on the controller and retrieved at any time.
 
 # The completed Field DeRotator
 
