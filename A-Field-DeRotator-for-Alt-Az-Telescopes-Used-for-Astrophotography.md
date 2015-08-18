@@ -11,3 +11,7 @@ exposure astrophotography. In order to overcome this flaw in alt-az
 mounted telescopes, I have designed and built a field derotator that
 removes this degree of freedom and thus allows alt-az telescopes to
 become astrophotography platforms.
+
+# The completed field derotator
+
+
