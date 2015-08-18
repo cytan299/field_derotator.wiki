@@ -20,6 +20,8 @@ become astrophotography platforms.
 
 ## The field derotator mounted on my LX200
 
+![The field derotator mounted on an LX200](https://github.com/cytan299/field_derotator/blob/master/frontend/derot/help/help_install/pics/setup.png)
+
 ## The GUI frontend
 
 ![The GUI frontend](https://github.com/cytan299/field_derotator/blob/master/frontend/derot/help/help_interface/pics/derotator_interface.png)
