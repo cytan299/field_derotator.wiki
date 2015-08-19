@@ -44,7 +44,7 @@ Here are the documents that I have written to support the installation and use o
 
 # Features of the Field DeRotator
 
-I have built the field derotator to be work as autonomously as possible. Here are some features that I have built into the system
+I have built the field derotator to work as autonomously as possible. Here are some features that I have built into the system
 
 * Control of the field derotator with a GUI via WIFI or USB serial.
 * Control of the field derotator in standalone mode with a controller box.
