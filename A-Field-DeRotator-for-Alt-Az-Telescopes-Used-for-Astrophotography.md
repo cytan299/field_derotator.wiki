@@ -40,6 +40,13 @@ Here are the documents that I have written to support the installation and use o
 * **GUI interface** The [GUI interface](http://rawgit.com/cytan299/field_derotator/master/frontend/derot/help/help_interface/help_interface.html) to control the field derotator remotely with a computer.
 * **Controller** The [Controller interface](http://rawgit.com/cytan299/field_derotator/master/frontend/derot/help/help_controller/help_controller.html) to allow standalone operation of the derotator.
 
+## Guides for building the field derotator
+
+Here's the guides that I have written for building the derotator and the electronics for controller and driver
+
+* **Mechanical derotator** [assembly manual](https://github.com/cytan299/field_derotator/tree/master/howto/assembly.pdf)
+* **Controller and driver** [build guide] (https://github.com/cytan299/field_derotator/tree/master/howto/controller.pdf)
+
 # Features of the Field DeRotator
 
 I have built the field derotator to work as autonomously as possible. Here are some features that I have built into the system
