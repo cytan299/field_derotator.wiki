@@ -42,7 +42,7 @@ Here are the documents that I have written to support the installation and use o
 
 ## Guides for building the field derotator
 
-Here's the guides that I have written for building the derotator and the electronics for controller and driver
+Here's the guides that I have written for building the derotator and the electronics of the controller and driver
 
 * **Mechanical derotator** [assembly manual](https://github.com/cytan299/field_derotator/tree/master/howto/assembly.pdf)
 * **Controller and driver** [build guide] (https://github.com/cytan299/field_derotator/tree/master/howto/controller.pdf)
