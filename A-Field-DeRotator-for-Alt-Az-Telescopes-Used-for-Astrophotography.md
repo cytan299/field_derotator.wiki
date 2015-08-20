@@ -65,14 +65,14 @@ I have built the field derotator to work as autonomously as possible. Here are s
 Here are the specifications of the mechanical derotator and the controller.
 
 ## Derotator specifications
-| Parameter          | Value | Units   | Comments                              |
-| -------------------| ------| --------| --------------------------------------|
-| Length             | 4.75  | inches  |                                       |
-| Breadth            | 3.25  | inches  |                                       |
-| Width              | 1.73  | inches  |from end to end                        |
-| Back focus         | 1.55  | inches  |optical connector to optical connector |
-| Weight             | 1.14  | pounds  |includes mounted electronics driver    |
-| Minimum correction | 0.0057| deg/step|                                       |
+| Parameter            | Value | Units   | Comments                              |
+| ---------------------| ------| --------| --------------------------------------|
+| Length               | 4.75  | inches  |                                       |
+| Breadth              | 3.25  | inches  |                                       |
+| Width                | 1.73  | inches  |from end to end                        |
+| Back focus           | 1.55  | inches  |optical connector to optical connector |
+| Weight               | 1.14  | pounds  |includes mounted electronics driver    |
+| Correction step size | 0.0057| deg/step|                                       |
 
 ## Controller specifications
 
