@@ -61,6 +61,19 @@ I have built the field derotator to work as autonomously as possible. Here are s
 * A software home position can be defined w.r.t. the hardware home position.
 * All limits and one software home position can be saved in EEPROM on the controller and retrieved at any time.
 
+# Specifications
+Here are the specifications of the mechanical derotator and the controller.
+
+## Derotator
+| Parameter          | Value | Units   | Comments                              |
+| -------------------| ------| --------| --------------------------------------|
+| Length             | 4.75  | inches  |                                       |
+| Breadth            | 3.25  | inches  |                                       |
+| Width              | 1.73  | inches  |from end to end                        |
+| Back focus         | 1.55  | inches  |optical connector to optical connector |
+| Weight             | 1.14  | pounds  |includes mounted electronics driver    |
+| Minimum correction | 0.0057| deg/step|                                       |
+
 # The completed Field DeRotator
 
 ## The controller and the derotator
