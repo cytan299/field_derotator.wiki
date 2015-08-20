@@ -64,7 +64,7 @@ I have built the field derotator to work as autonomously as possible. Here are s
 # Specifications
 Here are the specifications of the mechanical derotator and the controller.
 
-## Derotator
+## Derotator specifications
 | Parameter          | Value | Units   | Comments                              |
 | -------------------| ------| --------| --------------------------------------|
 | Length             | 4.75  | inches  |                                       |
@@ -73,6 +73,18 @@ Here are the specifications of the mechanical derotator and the controller.
 | Back focus         | 1.55  | inches  |optical connector to optical connector |
 | Weight             | 1.14  | pounds  |includes mounted electronics driver    |
 | Minimum correction | 0.0057| deg/step|                                       |
+
+## Controller specifications
+
+| Part            | Description                       | Vendor                     |
+| --------------  | ----------------------------------|----------------------------|
+| CPU Board       | Arduino MEGA2560                  | Arduino                    |
+| WIFI Board      | TI CC3000                         | Adafruit CC3000 WIFI       |
+| LCD Board       | LCD shield + push buttons         | Adafruit RGB LCD shield    |
+| LX200 comms     | 9600 baud serial line             | field rotator module       |
+| Driver comms    | Stepper pulses and Hall interrupt | field rotator module       |
+| USB Serial comms| Serial control with computer      | onboard Arduino USB serial |  
+
 
 # The completed Field DeRotator
 
