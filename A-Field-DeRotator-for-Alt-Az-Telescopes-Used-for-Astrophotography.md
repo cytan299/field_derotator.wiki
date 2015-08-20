@@ -76,14 +76,14 @@ Here are the specifications of the mechanical derotator and the controller.
 
 ## Controller specifications
 
-| Part            | Description                       | Vendor                     |
-| --------------  | ----------------------------------|----------------------------|
-| CPU Board       | Arduino MEGA2560                  | Arduino                    |
-| WIFI Board      | TI CC3000                         | Adafruit CC3000 WIFI       |
-| LCD Board       | LCD shield + push buttons         | Adafruit RGB LCD shield    |
-| LX200 comms     | 9600 baud serial line             | field rotator module       |
-| Driver comms    | Stepper pulses and Hall interrupt | field rotator module       |
-| USB Serial comms| Serial control with computer      | onboard Arduino USB serial |  
+| Part            | Description                                  | Vendor                     |
+| --------------  | ---------------------------------------------|----------------------------|
+| CPU Board       | Arduino MEGA2560                             | Arduino                    |
+| WIFI Board      | TI CC3000                                    | Adafruit CC3000 WIFI       |
+| LCD Board       | LCD shield + push buttons                    | Adafruit RGB LCD shield    |
+| LX200 comms     | 9600 baud serial line                        | field rotator module       |
+| Driver comms    | Stepper pulses and Hall interrupt            | field rotator module       |
+| USB Serial comms| Serial control with computer 115200 baud     | onboard Arduino USB serial |  
 
 
 # The completed Field DeRotator
