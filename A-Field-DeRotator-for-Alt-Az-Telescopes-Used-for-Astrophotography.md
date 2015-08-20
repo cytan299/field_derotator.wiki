@@ -83,7 +83,7 @@ Here are the specifications of the mechanical derotator and the controller.
 | LCD Board       | LCD shield + push buttons                    | Adafruit RGB LCD shield    |
 | LX200 comms     | 9600 baud serial line                        | field rotator module       |
 | Driver comms    | Stepper pulses and Hall interrupt            | field rotator module       |
-| USB Serial comms| Serial control with computer 115200 baud     | onboard Arduino USB serial |  
+| USB Serial comms| Serial control with computer at 115200 baud  | onboard Arduino USB serial |  
 
 
 # The completed Field DeRotator
