@@ -57,7 +57,7 @@ I have built the field derotator to work as autonomously as possible. Here are s
 * Derotation corrections are done automatically after the user presses a single button.
 * Hardware home position so that the user can always rotate the camera to a known position.
 * Software rotation limits that can be set by the user.
-* Derotator can be rotated to any arbitrary position to find a good guide star.
+* Derotator can be used to rotate the camera, and thus the off-axis guider, to any arbitrary position to find a good guide star.
 * A software home position can be defined w.r.t. the hardware home position.
 * All limits and one software home position can be saved in EEPROM on the controller and retrieved at any time.
 
