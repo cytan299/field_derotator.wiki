@@ -72,7 +72,7 @@ Here are the specifications of the mechanical derotator and the controller.
 | Width                | 1.73  | inches  |from end to end                        |
 | Back focus           | 1.55  | inches  |optical connector to optical connector |
 | Weight               | 1.14  | pounds  |includes mounted electronics driver    |
-| Correction step size | 0.0057| deg/step|1 mrad/step                           |
+| Correction step size | 0.0597| deg/step|1 mrad/step                           |
 
 ## Controller specifications
 
