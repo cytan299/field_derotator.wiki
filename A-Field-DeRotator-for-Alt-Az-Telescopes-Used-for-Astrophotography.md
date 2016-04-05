@@ -115,6 +115,10 @@ This is the Hercules cluster with the derotator turned *on* with the same integr
 
 I would like to thank D. Johnson and J. Larson for modifying the gears used in this project. The field derotator could not have been built without their help.
 
+# Publications
+
+This project has been published in [Circuit Cellar Ink](http://www.circuitcellar.com) Issues 309 (April 2016) and 310 (May 2016), titled "A Field DeRotator for Astrophotography by C.Y. Tan" Parts 1 and 2. Details of the motivation for building the field derotator can be found in Issue 308 and the description of the electronic circuits, and gear ratio calculations can be found in Issue 309. 
+
 # Copyright
 All the software, documentation, hardware that I have written is
 copyright 2015 C.Y. Tan.
